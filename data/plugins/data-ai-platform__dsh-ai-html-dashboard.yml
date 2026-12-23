@@ -1,0 +1,6 @@
+url: https://github.com/data-ai-platform/dsh-ai-html-dashboard
+name: data-ai-platform/dsh-ai-html-dashboard
+category: docs
+description:
+  en: 'Turns an existing data report conclusion into an HTML dashboard: request generation, wait for completion, locate the artifact and preview the HTML in DeepSeek Harness.'
+  zh: '把已有的数据报告结论生成 HTML 看板：在 DeepSeek Harness 中发起生成、等待完成、定位产物，并支持侧边栏预览。'
